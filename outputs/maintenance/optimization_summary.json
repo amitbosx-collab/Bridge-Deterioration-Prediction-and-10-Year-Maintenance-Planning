@@ -1,0 +1,98 @@
+{
+  "fleet_metadata": {
+    "baseline_latest_year": 2022,
+    "fleet_size": 3483,
+    "median_deck_area_sqm": 788.88,
+    "bridges_imputed_median_area": 0,
+    "total_deck_area_sqm": 4879827.7,
+    "initial_poor_bridges": 18,
+    "initial_mean_rating": 6.9509
+  },
+  "cost_assumptions_hypothetical_usd": {
+    "repair_cost_per_sqm": 500.0,
+    "replacement_cost_per_sqm": 2500.0,
+    "total_replacement_value_usd": 12199569250.0,
+    "low_annual_budget_3pct_usd": 365987077.5,
+    "medium_annual_budget_5pct_usd": 609978462.5,
+    "high_annual_budget_10pct_usd": 1219956925.0
+  },
+  "scenario_comparison": [
+    {
+      "BUDGET_SCENARIO": "none (0%)",
+      "STRATEGY": "No Maintenance",
+      "ANNUAL_BUDGET_USD": 0.0,
+      "TOTAL_10YR_SPEND_USD": 0.0,
+      "TOTAL_REPAIRS": 0,
+      "TOTAL_REPLACEMENTS": 0,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 48.66,
+      "YEAR10_POOR_PCT": 1.4,
+      "YEAR10_MEAN_RATING": 6.541
+    },
+    {
+      "BUDGET_SCENARIO": "low (3%)",
+      "STRATEGY": "Worst-First",
+      "ANNUAL_BUDGET_USD": 365987077.5,
+      "TOTAL_10YR_SPEND_USD": 354351775.0,
+      "TOTAL_REPAIRS": 800,
+      "TOTAL_REPLACEMENTS": 6,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 11.4,
+      "YEAR10_POOR_PCT": 0.33,
+      "YEAR10_MEAN_RATING": 6.7351
+    },
+    {
+      "BUDGET_SCENARIO": "low (3%)",
+      "STRATEGY": "Proposed ILP Optimal",
+      "ANNUAL_BUDGET_USD": 365987077.5,
+      "TOTAL_10YR_SPEND_USD": 590666210.0,
+      "TOTAL_REPAIRS": 257,
+      "TOTAL_REPLACEMENTS": 393,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 10.78,
+      "YEAR10_POOR_PCT": 0.31,
+      "YEAR10_MEAN_RATING": 6.792
+    },
+    {
+      "BUDGET_SCENARIO": "medium (5%)",
+      "STRATEGY": "Worst-First",
+      "ANNUAL_BUDGET_USD": 609978462.5,
+      "TOTAL_10YR_SPEND_USD": 354351775.0,
+      "TOTAL_REPAIRS": 800,
+      "TOTAL_REPLACEMENTS": 6,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 11.4,
+      "YEAR10_POOR_PCT": 0.33,
+      "YEAR10_MEAN_RATING": 6.7351
+    },
+    {
+      "BUDGET_SCENARIO": "medium (5%)",
+      "STRATEGY": "Proposed ILP Optimal",
+      "ANNUAL_BUDGET_USD": 609978462.5,
+      "TOTAL_10YR_SPEND_USD": 635032640.0,
+      "TOTAL_REPAIRS": 231,
+      "TOTAL_REPLACEMENTS": 416,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 10.73,
+      "YEAR10_POOR_PCT": 0.31,
+      "YEAR10_MEAN_RATING": 6.7939
+    },
+    {
+      "BUDGET_SCENARIO": "high (10%)",
+      "STRATEGY": "Worst-First",
+      "ANNUAL_BUDGET_USD": 1219956925.0,
+      "TOTAL_10YR_SPEND_USD": 354351775.0,
+      "TOTAL_REPAIRS": 800,
+      "TOTAL_REPLACEMENTS": 6,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 11.4,
+      "YEAR10_POOR_PCT": 0.33,
+      "YEAR10_MEAN_RATING": 6.7351
+    },
+    {
+      "BUDGET_SCENARIO": "high (10%)",
+      "STRATEGY": "Proposed ILP Optimal",
+      "ANNUAL_BUDGET_USD": 1219956925.0,
+      "TOTAL_10YR_SPEND_USD": 635032640.0,
+      "TOTAL_REPAIRS": 231,
+      "TOTAL_REPLACEMENTS": 416,
+      "YEAR10_EXPECTED_POOR_BRIDGES": 10.73,
+      "YEAR10_POOR_PCT": 0.31,
+      "YEAR10_MEAN_RATING": 6.7939
+    }
+  ]
+}
