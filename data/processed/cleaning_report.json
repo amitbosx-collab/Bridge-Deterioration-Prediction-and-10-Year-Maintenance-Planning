@@ -1,0 +1,35 @@
+{
+  "raw_records_loaded": 494883,
+  "non_georgia_records_removed": 0,
+  "empty_structure_id_removed": 0,
+  "non_primary_record_type_removed": 41875,
+  "exact_duplicate_rows_removed": 0,
+  "missing_inspect_year_removed": 90,
+  "out_of_range_inspect_year_removed": 4,
+  "annual_snapshot_duplicates_removed": 216809,
+  "invalid_ratings_set_to_nan": {
+    "DECK_RATING": 0,
+    "SUPERSTRUCTURE_RATING": 0,
+    "SUBSTRUCTURE_RATING": 0,
+    "CHANNEL_RATING": 0,
+    "CULVERT_RATING": 0
+  },
+  "final_cleaned_inspection_records": 236105,
+  "unique_structures": 18666,
+  "unique_non_culvert_bridges": 12697,
+  "inspect_year_range": [
+    1990,
+    2022
+  ],
+  "transition_classification_counts": {
+    "NO_CHANGE": 113848,
+    "CULVERT_NOT_APPLICABLE": 87029,
+    "DETERIORATION": 13177,
+    "INITIAL_RECORD": 12663,
+    "UPWARD_POSSIBLE_INSPECTOR_DISAGREEMENT": 6325,
+    "UPWARD_PROBABLE_REPAIR": 2365,
+    "UPWARD_RECONSTRUCTION_OR_REPLACEMENT": 646,
+    "MISSING_COMPONENT_RATING": 52
+  },
+  "upward_jumps_total": 9336
+}

@@ -1,0 +1,8 @@
+{
+  "selected_bridge_type": "Prestressed Concrete",
+  "codes": [
+    5,
+    6
+  ],
+  "reason": "Prestressed Concrete satisfies all sufficiency criteria and is preferred per project guidelines: 3,711 unique non-culvert bridges across 32,562 chronological inspection records, 3,047 bridges (82.1%) with >=3 valid inspections, 100.0%+ rating completeness, 100.0% age & 100.0% ADT completeness, and 29,394 usable transitions (3,150 downward decay events)."
+}
