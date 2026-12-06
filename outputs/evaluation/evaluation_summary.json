@@ -1,0 +1,58 @@
+{
+  "train_period": "<= 2012",
+  "test_period": "2013-2022",
+  "train_transition_pairs": 16302,
+  "test_transition_pairs": 10043,
+  "cohort_2012_size": 2357,
+  "rating_8_to_7_analysis": {
+    "n_2yr_observations_from_8": 3613,
+    "observed_2yr_8_to_7_prob": 0.26377,
+    "observed_2yr_8_to_le7_prob": 0.278162,
+    "observed_2yr_stay_8_prob": 0.721838,
+    "annual_8_to_le7_survival_root": 0.15039,
+    "annual_8_to_7_matrix_root": 0.144585,
+    "annual_8_to_7_mle_all_dt": 0.159361,
+    "naive_divide_by_2_comparison": 0.139081,
+    "explanation": "Over a 2-year interval, staying in Rating 8 requires surviving Year 1 AND Year 2: P(stay 2 yrs) = (1 - q_8)^2. Thus q_8 = 1 - sqrt(P(stay 2 yrs)), rather than p_2yr / 2 which ignores the second-order compounding term q_8^2 and multi-step drops (8->7->6)."
+  },
+  "fleet_distribution_metrics": [
+    {
+      "model": "Age_Traffic_Covariate_Markov",
+      "mean_rating_mae": 0.1998,
+      "mean_rating_rmse": 0.2693,
+      "poor_share_mae_pct_pts": 1.082,
+      "avg_distribution_tvd_pct": 13.853,
+      "final_2022_tvd_pct": 35.108,
+      "avg_distribution_rmse_pct": 5.291
+    },
+    {
+      "model": "Markov_MLE_1yr",
+      "mean_rating_mae": 0.1631,
+      "mean_rating_rmse": 0.2285,
+      "poor_share_mae_pct_pts": 1.129,
+      "avg_distribution_tvd_pct": 12.172,
+      "final_2022_tvd_pct": 30.658,
+      "avg_distribution_rmse_pct": 4.572
+    },
+    {
+      "model": "Markov_MatrixRoot_1yr",
+      "mean_rating_mae": 0.1518,
+      "mean_rating_rmse": 0.2177,
+      "poor_share_mae_pct_pts": 1.084,
+      "avg_distribution_tvd_pct": 12.306,
+      "final_2022_tvd_pct": 30.62,
+      "avg_distribution_rmse_pct": 4.618
+    }
+  ],
+  "individual_transition_metrics": {
+    "n_test_pairs": 10043,
+    "covariate_pair_mae": 0.1482,
+    "covariate_pair_rmse": 0.2666,
+    "covariate_top1_accuracy_pct": 91.57,
+    "covariate_within1_accuracy_pct": 99.8,
+    "mle_markov_pair_mae": 0.137,
+    "mle_markov_pair_rmse": 0.266,
+    "mle_top1_accuracy_pct": 91.52,
+    "mle_within1_accuracy_pct": 99.8
+  }
+}
