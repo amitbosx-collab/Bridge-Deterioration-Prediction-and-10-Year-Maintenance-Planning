@@ -1,0 +1,45 @@
+project:
+  name: Bridge Deterioration Prediction and 10-Year Maintenance Planning
+  state: Georgia (GA)
+  state_fips: '13'
+  data_source: Official FHWA National Bridge Inventory (NBI) Historical Archive (1992-2022)
+  coding_guide_url: https://www.fhwa.dot.gov/bridge/mtguide.pdf
+bridge_selection:
+  assigned_bridge_type: Prestressed Concrete
+  material_codes:
+  - 5
+  - 6
+  candidates:
+    Prestressed Concrete:
+    - 5
+    - 6
+    Steel:
+    - 3
+    - 4
+    Reinforced Concrete:
+    - 1
+    - 2
+modeling:
+  train_end_year: 2012
+  test_start_year: 2013
+  test_end_year: 2022
+  poor_rating_threshold: 4
+  min_valid_rating: 0
+  max_valid_rating: 9
+maintenance_costs:
+  currency: USD
+  currency_symbol: $
+  repair_cost_per_sqm: 500.0
+  replacement_cost_per_sqm: 2500.0
+  repair_fraction_of_replacement: 0.2
+  is_hypothetical_assumption: true
+budget_scenarios:
+  low: 0.03
+  medium: 0.05
+  high: 0.1
+  primary_scenario: medium
+planning:
+  horizon_years: 10
+  repair_rating_gain: 2
+  repair_max_rating: 8
+  replace_target_rating: 9

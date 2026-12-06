@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw & large generated data (keep folder structure via .gitkeep if needed)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.parquet
+data/processed/cleaned_bridge_data.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
