@@ -1,0 +1,56 @@
+{
+  "total_rows": 494883,
+  "total_columns_loaded": 53,
+  "unique_structures_raw_stripped": 21172,
+  "nbi_file_years": [
+    1992,
+    2022
+  ],
+  "num_file_years": 31,
+  "exact_duplicate_rows": 0,
+  "duplicate_structure_file_year": 9804,
+  "duplicate_structure_inspect_year": 216812,
+  "culvert_records_pct": 33.98,
+  "invalid_rating_diagnostics": {
+    "DECK_COND_058": {
+      "count": 0,
+      "n_count": 168152,
+      "blank_count": 41968,
+      "sample_invalid_values": {}
+    },
+    "SUPERSTRUCTURE_COND_059": {
+      "count": 0,
+      "n_count": 168188,
+      "blank_count": 41968,
+      "sample_invalid_values": {}
+    },
+    "SUBSTRUCTURE_COND_060": {
+      "count": 0,
+      "n_count": 168109,
+      "blank_count": 41968,
+      "sample_invalid_values": {}
+    },
+    "CULVERT_COND_062": {
+      "count": 0,
+      "n_count": 284825,
+      "blank_count": 41895,
+      "sample_invalid_values": {}
+    }
+  },
+  "latest_year": 2022,
+  "latest_year_material_counts": {
+    "Concrete": 7709,
+    "Prestressed Concrete": 3366,
+    "Steel": 2628,
+    "Steel Continuous": 955,
+    "Wood or Timber": 152,
+    "Prestressed Concrete Continuous": 108,
+    "Concrete Continuous": 98,
+    "Aluminum / Wrought Iron / Cast Iron": 9,
+    "Masonry": 6,
+    "Other": 3
+  },
+  "age_median_years": 35.0,
+  "adt_median": 1800.0,
+  "poor_records_pct_non_culvert": 10.19
+}
